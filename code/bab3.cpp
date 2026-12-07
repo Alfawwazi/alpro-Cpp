@@ -1,24 +1,25 @@
 #include<iostream>
-
 using namespace std;
-
-int main()
+int main(int argc, char const *argv[])
 {
-    int a,b,c;
-
-    cout << "pertambahan" << endl;
-    cout << "masukan nilai a :";
+    int a,b,c,d,e;
+    cout << "masukan harga barang 1 : ";
     cin >> a;
-    cout << "masukan nilai b :";
+    cout << "masukan harga barang 2 : ";
     cin >> b;
-
+    cout << endl;
     c = a + b;
-
-    cout << a;
-    cout << " + ";
-    cout << b;
-    cout << " = ";
+    cout << "total kedua harga : ";
     cout << c << endl;
-
+    if (a>b){
+        d = a-b;
+    }else{
+        d = b-a;
+    }
+    cout << "selish kedua harga : ";
+    cout << d << endl;
+    e = (a+b)/2;
+    cout << "rata-rata harga kedua barang : ";
+    cout << e << endl;
     return 0;
 }
